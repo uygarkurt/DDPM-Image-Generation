@@ -39,3 +39,17 @@ Huggingface's [Train a diffusion model](https://huggingface.co/docs/diffusers/tu
 
 ## Contact <a class="anchor" id="contact"></a>
 You can contact me with this email address: uygarsci@gmail.com
+
+## Citation
+
+If you use this implementation in your research, please cite it as follows:
+
+```bibtex
+@misc{kurt2023ddpm,
+  title        = {Train DDPM/Diffusion Model for Image Generation},
+  author       = {Kurt, Uygar},
+  year         = {2023},
+  publisher    = {GitHub},
+  howpublished = {\url{https://github.com/uygarkurt/DDPM-Image-Generation}}
+}
+```
